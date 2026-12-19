@@ -1,0 +1,18 @@
+date,category,merchant,amount,notes
+2026-01-08,Fitness,City Gym,65.00,Started 5am workout routine
+2026-01-19,Education,Tech Books,42.00,Purchased system design and productivity books
+2026-02-11,Dining,DoorDash,48.50,Late-night takeout during Q1 product deadline
+2026-02-15,Dining,DoorDash,53.20,Skipped cooking again due to overtime sprint
+2026-03-04,Software,CloudHost,24.00,Hosting for side project v1
+2026-03-22,Income,Side Project Consulting,0.00,Turned down freelance gig to protect weekends and ship v1
+2026-04-10,Productivity,Noise-Canceling Earplugs,29.00,Morning 8-10am deep work block setup
+2026-05-07,Medical,Sports Physio Clinic,120.00,Private: knee soreness consultation after running
+2026-05-12,Health,Community Pool,40.00,Switched from running to swimming twice a week
+2026-06-18,Travel,Regional Rail,185.00,Family summer trip; paused side project for 2 weeks
+2026-07-19,Community,Local Builders Meetup,15.00,Demoed v1 prototype and onboarded 3 beta users
+2026-08-05,Software,Unused Analytics SaaS,49.00,Forgot to cancel trial subscription
+2026-08-24,Revenue,Beta Subscriber,-19.00,First paying user after simplifying onboarding to 2 steps
+2026-09-16,Dining,Coffee & Takeout,64.00,Brain fog week after attempting a second side project
+2026-10-09,Health,Community Pool,40.00,Consistent swim routine and 7.5h sleep average
+2026-11-14,Finance,Subscription Audit,-140.00,Canceled unused SaaS tools and impulse subscriptions
+2026-12-06,Savings,Emergency Fund Transfer,500.00,Private: moved Q4 savings into emergency buffer
